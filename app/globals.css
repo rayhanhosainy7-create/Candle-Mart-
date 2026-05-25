@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #0A0A0A;
+  --foreground: #F5F5F5;
+  --font-inter: 'Inter', sans-serif;
+  --font-playfair: 'Playfair Display', serif;
+}
+
+body {
+  background-color: #0A0A0A;
+  color: #F5F5F5;
+  font-family: var(--font-inter);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-playfair);
+}
+
+::selection {
+  background: rgba(255,255,255,0.2);
+  color: white;
+}
+
+/* Glassmorphism utilities */
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.glass-dark {
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+}
+
+/* Button utilities */
+.luxury-button {
+  position: relative;
+  overflow: hidden;
+  padding: 0.75rem 2rem;
+  border-radius: 9999px;
+  transition: all 0.5s ease;
+  cursor: pointer;
+}
+.luxury-button:hover { transform: scale(1.05); }
+.luxury-button:active { transform: scale(0.95); }
+
+.luxury-button-primary { background: white; color: black; }
+.luxury-button-primary:hover { background: rgba(255,255,255,0.9); }
+
+.luxury-button-outline { border: 1px solid rgba(255,255,255,0.2); color: white; }
+.luxury-button-outline:hover { background: rgba(255,255,255,0.05); }
+
+.gradient-button {
+  background: linear-gradient(to right, #a855f7, #ec4899, #f97316);
+  color: white;
+  font-weight: 500;
+}
+.gradient-button:hover { opacity: 0.9; }
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.1); border-radius: 9999px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(255,255,255,0.2); }
+
+/* Custom cursor */
+.custom-cursor {
+  position: fixed; top: 0; left: 0;
+  width: 32px; height: 32px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.3);
+  pointer-events: none; z-index: 9999;
+  transition: transform 0.1s ease-out;
+}
+.custom-cursor-dot {
+  position: fixed; top: 0; left: 0;
+  width: 6px; height: 6px;
+  background: white; border-radius: 50%;
+  pointer-events: none; z-index: 9999;
+  transition: transform 0.075s ease-out;
+}
+
+/* Float animation */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+.animate-float { animation: float 6s ease-in-out infinite; }
