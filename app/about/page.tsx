@@ -118,7 +118,7 @@ export default function AboutPage() {
               { number: '15+', label: 'Countries Served' },
             ].map((stat, i) => (
               <div key={i}>
-                <div className="font-serif text-4xl md:text-5xl font-bold mb-2">{stat.number}</div>
+                <div className="font-sans text-4xl md:text-5xl font-bold mb-2">{stat.number}</div>
                 <div className="text-white/40 text-xs uppercase tracking-widest">{stat.label}</div>
               </div>
             ))}

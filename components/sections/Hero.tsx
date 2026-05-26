@@ -127,7 +127,7 @@ export default function Hero() {
             { number: '5★', label: 'Average Rating' },
           ].map((stat, i) => (
             <div key={i} className="text-center">
-              <div className="font-serif text-2xl md:text-3xl font-bold">{stat.number}</div>
+              <div className="font-sans text-2xl md:text-3xl font-bold">{stat.number}</div>
               <div className="text-white/40 text-xs mt-1 tracking-wider uppercase">{stat.label}</div>
             </div>
           ))}
